@@ -225,8 +225,8 @@ jobs:
             default-channel: conda-forge
           - python-version: '3.12'
             default-channel: conda-forge
-          - python-version: '3.14'
-            default-channel: defaults
+          - default-channel: defaults
+            python-version: '3.14'
           - test-type: unit
             test-group: 3
           - runs-on: ubuntu-24.04-arm
